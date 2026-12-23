@@ -11,9 +11,9 @@ A simple Dinosaur Game built from scratch using Python and Pygame.
     <th>Game Over</th>
   </tr>
   <tr>
-    <td><img src="./Assets/Demo/menu.png" width="250"></td>
-    <td><img src="./Assets/Demo/play.png" width="250"></td>
-    <td><img src="./Assets/Demo/over.png" width="250"></td>
+    <td><img src="./assets/Demo/menu.png" width="250"></td>
+    <td><img src="./assets/Demo/play.png" width="250"></td>
+    <td><img src="./assets/Demo/over.png" width="250"></td>
   </tr>
 </table>
 
